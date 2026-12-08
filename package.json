@@ -1,0 +1,14 @@
+{
+  "name": "ecs-slidev-simple",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "slidev slide.md --open",
+    "build": "slidev build slide.md",
+    "export": "slidev export slide.md"
+  },
+  "dependencies": {
+    "@slidev/cli": "latest",
+    "@slidev/theme-default": "latest"
+  }
+}
